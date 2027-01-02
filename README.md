@@ -1,3 +1,5 @@
+**Deprecated: use ioBroker.devices**
+
 ![Logo](admin/material.png)
 # ioBroker.material
 
