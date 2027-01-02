@@ -1,3 +1,5 @@
+**Deprecated. This adapter is not developed anymore and was removed from the ioBroker repositories. Please do not install it any longer. Use ioBroker.devices or ioBroker.aura instead.**
+
 ![Logo](admin/material.png)
 # ioBroker.material
 
